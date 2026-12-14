@@ -27,3 +27,19 @@ Job-Application-Tracker/
 │   └── styles.css        # Custom styling
 └── js/
     └── app.js            # Shared CRUD, filtering, KPI calculation, and auth validation logic
+```
+
+## How to Run Locally
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/AnumoluSrinath/Job-Application-Tracker.git](https://github.com/AnumoluSrinath/Job-Application-Tracker.git)
+   ```
+2. Open the project folder and launch `index.html` in any web browser (or open with VS Code Live Server).
+
+## Phase 2 Roadmap
+- **User-Specific Sessions:** Display the logged-in user's profile in the navbar with logout support and isolated per-user job lists.
+- **Interactive Kanban & Analytics Views:** Activate the Kanban Board and Analytics sidebar views for visual pipeline tracking.
+- **Full-Stack Upgrade:** Migrate persistence from `localStorage` to a **Java Spring Boot + MySQL** REST API backend.
+
+## Author
+- **Srinath Anumolu** — [GitHub](https://github.com/AnumoluSrinath) | [LinkedIn](https://www.linkedin.com/in/anumolusrinath)
