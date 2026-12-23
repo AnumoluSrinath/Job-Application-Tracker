@@ -3,7 +3,7 @@
 A responsive, browser-based web application to organize, track, and filter job applications through every stage of the hiring pipeline (`Applied`, `Interview`, `Offer`, and `Rejected`).
 
 ## Live Demo
-- **GitHub Pages:** https://anumolusrinath.github.io/Job-Application-Tracker/
+- **GitHub Pages:** 
 
 ## Key Features (Phase 1)
 - **Dashboard & Live KPI Cards:** Automatically calculates and displays counts for **Total Applications**, **Applied**, **Interviews**, and **Offers**.
