@@ -22,6 +22,7 @@ Job-Application-Tracker/
 ├── index.html            # Main dashboard with sidebar, KPI cards, filters, and applications table
 ├── add_application.html  # Form page for adding and editing job applications
 ├── login.html            # User login page
+├── setting.html          # Update company name
 ├── signup.html           # User registration page
 ├── css/
 │   └── styles.css        # Custom styling
